@@ -1,4 +1,4 @@
-# Digantara — Mission Design Engineer Assignment (Question 1)
+# Mission Design Engineer Assignment (Question 1)
 
 This repository contains the Python implementation for **Question 1** of the Digantara Mission Design Engineer assignment. It evaluates geometric crossings and optical visibility windows over a 24-hour period (`2025-09-01 00:00:00 UTC` to `2025-09-02 00:00:00 UTC`) for space object **NORAD 63223 (`25052P`)** across both a **space-based tracker** and a **ground-based tracker**.
 
